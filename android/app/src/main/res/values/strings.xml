@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shoxrux 3D Olami</string>
+    <string name="title_activity_main">Shoxrux 3D Olami</string>
+    <string name="package_name">uz.shoxrux.olami</string>
+    <string name="custom_url_scheme">uz.shoxrux.olami</string>
+</resources>
