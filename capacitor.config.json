@@ -1,0 +1,8 @@
+{
+  "appId": "uz.shoxrux.olami",
+  "appName": "Shoxrux 3D Olami",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
